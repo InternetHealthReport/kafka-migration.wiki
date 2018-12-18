@@ -1,3 +1,5 @@
+
+***
 Kafka Multi Cluster Setup (Note: Intitial individual kafka setup should be run first)
 
 The next few steps must be done for every computer you plan to use.
@@ -27,7 +29,7 @@ kafka0 192.168.0.128
 4. create a directory called "zookeeperLogs" in the kafka directory
 
 5. Edit the zookeeper.properties file in Kafka/config
-``Note: This only needs to be done once, all computers can have the exact same zookeeper config file. I find it easier to go through this process with a base file and change it as needed.``
+~~Note: This only needs to be done once, all computers can have the exact same zookeeper config file. I find it easier to go through this process with a base file and change it as needed.~~
 I THOUGHT this was true, and it almost is, but theres a slight difference for each file.
 (An example configuration can be found on the kafka-migration github)
 
@@ -111,3 +113,7 @@ in the cluster.  This will maximize performance, but will take up more disk spac
 
 
 
+
+***
+
+***
