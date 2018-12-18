@@ -16,11 +16,19 @@ Should end up looking the same on every computer.  For the test instance mine wa
 192.168.0.100   Kafka1
 192.168.0.129   Kafka2
 
+Note! if you use the name you gave the computer for these, you may end up with something like:
+kafka0 127.0.1.1  <- delete this one
+...
+kafka0 192.168.0.128
+
+
+
 
 4. create a directory called "zookeeperLogs" in the kafka directory
 
 5. Edit the zookeeper.properties file in Kafka/config
-Note: This only needs to be done once, all computers can have the exact same zookeeper config file. I find it easier to go through this process with a base file and change it as needed.
+``Note: This only needs to be done once, all computers can have the exact same zookeeper config file. I find it easier to go through this process with a base file and change it as needed.``
+I THOUGHT this was true, and it almost is, but theres a slight difference for each file.
 (An example configuration can be found on the kafka-migration github)
 
 The different values are:
@@ -44,6 +52,18 @@ server.# = private IP Address:port1:port2
 
 where # is the number you decided in step one, with that machines corresponding private IP address
 
+IMPORTANT NOTE: This is the one area where the config files will differ from each other.  
+For each file, when writing the ip adress for the server number correspondign to the computer youre using, the ip adress should be written as 0.0.0.0
+Example:
+for computer 0, it should look like
+server.0 = 0.0.0.0:2888:3888
+server.1 = 192.168.0.etc:2889:3890
+server.2 = 192.168.0.etc:2890:3890
+but computer 1 will look like
+
+server.0 = 192.168.0.etc:2888:3888
+server.1 = 0.0.0.0:2889:3889
+server.2 = 192.168.0.etc:2890:3890
 as for the ports, the defaults are ip:2888:3888
 it works to start from there. e.g.
 ip0:2888:3888
