@@ -107,6 +107,16 @@ different aliases paired with the port set in the zookeeper configuratiojn file
 
 zookeeper.connect=Kafka0:2181,Kafka1:2181,Kafka2:2181
 
+(NOTE: Small new change as to log location)
+the default is to keep the logs in /tmp/kafkalogs, which meant that
+every night when I shut down the computers the metadata for Kafka got deleted,
+which causes all sorts of problems.
+Now I have the log location set to /home/noah/Desktop/Kafka/kafkaLogs
+which is right next to the zookeeperLogs
+Realistically this could probably go anywhere you want as long as its not getting 
+periodically deleted, I just put it there for convenience. 
+
+
 The only other recommended change is to set num.partitions to the total number of machines 
 in the cluster.  This will maximize performance, but will take up more disk space.
 
