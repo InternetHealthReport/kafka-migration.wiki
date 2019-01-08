@@ -30,4 +30,5 @@ use the command:
 Similar to zookeeper, this terminal is now the log for kafka.
 This is all you need if you now want to run programs with the kafka API.
 
-
+# 4. Testing if things work
+https://kafka.apache.org/quickstart
