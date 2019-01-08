@@ -88,7 +88,7 @@ syncLimit
 
 syncLimit is similar to initLimit, but it is the amount of time given to followers to sync when they have already established a connection with the leader.  If these followers fall behind, they will be dropped and the other zookeeper instances will keep going without it. Currently set at:
 
-synLimit = 10
+syncLimit = 10
 
 6. Edit the server.properties file in config
 There isn't too much to change in here.  Most of the settings have to do 
