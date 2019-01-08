@@ -13,7 +13,7 @@ https://www.apache.org/info/verification.html
 un-tar the download
 >tar -xzf "kafkaFileName"
 
-from here on make sure your working the in directory you just un-tarred
+from here on make sure you are working in the directory you just un-tarred
 
 # 2. Start Zookeeper
 use the command:
