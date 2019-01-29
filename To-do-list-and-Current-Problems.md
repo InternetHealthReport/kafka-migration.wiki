@@ -4,3 +4,9 @@
 
 * consume the ripe data into the raclette code.
 
+* as we get into publishing bigger messages, likely going to need to tweak max message size configurations
+     in Producer: max.request.size (in the producer                           config in the program itself)
+
+     in Consumer: max,partition.fetch.bytes in program consumer
+     
+     in Broker:  message.max.bytes
