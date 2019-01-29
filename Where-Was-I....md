@@ -1,1 +1,0 @@
-Startup services MOSTLY work.  There seems to be a problem with kafka 0's kafka startup process.  Double check the config files and make sure the old services in init.d and lib are deleted
