@@ -10,3 +10,5 @@
      in Consumer: max,partition.fetch.bytes in program consumer
      
      in Broker:  message.max.bytes
+
+* Also, reading a lot about how Kafka is supposed to work,in that its most effective for a very large amount of small messages, rather than a small amount of large messages. Can we break our current method into many smaller forms?
