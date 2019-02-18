@@ -2,7 +2,6 @@
 
 * need to check how similar the config files can be
 
-* consume the ripe data into the raclette code.
 
 * as we get into publishing bigger messages, likely going to need to tweak max message size configurations
      in Producer: max.request.size (in the producer                           config in the program itself)
@@ -12,3 +11,6 @@
      in Broker:  message.max.bytes
 
 * Also, reading a lot about how Kafka is supposed to work,in that its most effective for a very large amount of small messages, rather than a small amount of large messages. Can we break our current method into many smaller forms?
+
+NOTE: To start raclette.py use:
+python3 raclette/raclette.py -C conf/asc-start.conf
