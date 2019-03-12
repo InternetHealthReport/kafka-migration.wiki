@@ -1,10 +1,11 @@
-*Last Left Off: kafkasaver.py doesnt seem to actually be publishing anything, which is odd.  going to leave it running, and hopefully when I come back there will be at least some indication to why thats the case.  (On further reflection, This is probably because it doesnt reach the "Start REdording diff. RTTs, stage.) not getting to logging.info("start recording diff. RTTs (ts={})".format(ts))
+*Last Left Off: Kafka Saver (Mostly) works, time to find out whats next!
 
-
-* Currently it looks like the first machine to startup often has the kafka service fail.  Im pretty sure this is because zookeeper doesnt start up fast enough, so the kafka connection times out.  Changed zookeeper.connection.timeout value in the kafka server config file to 30 seconds as opposed to the original 6, this should do it, but remains to be seen
-
+* Currently it looks like the first machine to startup often has the kafka service fail.  Im pretty sure this is because zookeeper doesnt start up fast enough, so the kafka connection times out. 
 * need to check how similar the config files can be
 
+* Be careful when using groups.  If one consumer is using the  group first, its likely it will clean through all the messages before the other gets to it.  Groups are for having multiple machines use the same data without overlapping.
+
+*"""No broker metadata found in MetadataResponse""" happens sometimes when using raclette.  Im really not sure... I think it has something to do with how Kafka closes.  If it doesnt end cleanly, it may mess up how the data is saved for the next use, but thats mostly an educated guess.
 
 * as we get into publishing bigger messages, likely going to need to tweak max message size configurations
      in Producer: max.request.size (in the producer                           config in the program itself)
