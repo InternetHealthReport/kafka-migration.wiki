@@ -1,5 +1,5 @@
 *Last Left Off: save kafkasaver data to sqlite.
-modify test_cousteau to take two arguments, start time and end time, and if no arguments are given use the current every ten minutes strategy.
+modify test_cousteau to take two arguments, start time and end time, and if no arguments are given use the current every ten minutes strategy.// this is mostly done but i need to add directions to the readme.  For this and a lot of other things...
 
 * Currently it looks like the first machine to startup often has the kafka service fail.  Im pretty sure this is because zookeeper doesnt start up fast enough, so the kafka connection times out. 
 * need to check how similar the config files can be
