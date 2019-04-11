@@ -1,5 +1,4 @@
-*Last Left Off: save kafkasaver data to sqlite.
-modify test_cousteau to take two arguments, start time and end time, and if no arguments are given use the current every ten minutes strategy.// this is mostly done but i need to add directions to the readme.  For this and a lot of other things...
+*Last Left Off: Add timestamps to raclette as well as the download, change kafka log retention (Maybe), use consuemr test to build and sqlite database. (To make sure its the same)  Can parameters be added to the consumer, so that it only takes messages from a certain time frame? will that let the program keep moving? Otherwise can kafka say when its done?
 
 * Currently it looks like the first machine to startup often has the kafka service fail.  Im pretty sure this is because zookeeper doesnt start up fast enough, so the kafka connection times out. 
 * need to check how similar the config files can be
