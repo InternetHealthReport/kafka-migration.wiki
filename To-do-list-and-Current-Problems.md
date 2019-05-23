@@ -1,4 +1,6 @@
-*Last Left Off: Add timestamps to raclette as well as the download, change kafka log retention (Maybe), use consuemr test to build and sqlite database. (To make sure its the same)  Can parameters be added to the consumer, so that it only takes messages from a certain time frame? will that let the program keep moving? Otherwise can kafka say when its done? When producing to kafka, set the timestamp to the value of time within the traceroute report.
+*Last Left Off: Add timestamps to raclette as well as the download, change kafka log retention (Maybe), use consuemr test to build and sqlite database. (To make sure its the same)  Can parameters be added to the consumer, so that it only takes messages from a certain time frame? will that let the program keep moving? Otherwise can kafka say when its done? When producing to kafka, set the timestamp to the value of time within the traceroute report. Close, just cant quite get the time and seek to work
+
+IMPORTANT.  ATLAS traceroutes save their timestamps in unix seconds, but kafka uses milliseconds.  Should I multiply it by 100 before changing the kafka timestamp, or juse leave it.
 
 * Currently it looks like the first machine to startup often has the kafka service fail.  Im pretty sure this is because zookeeper doesnt start up fast enough, so the kafka connection times out. 
 * need to check how similar the config files can be
